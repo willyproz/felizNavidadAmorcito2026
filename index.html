@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Para Cathy, en Navidad</title>
+<meta name="claude:search" content="Regalo web romántico de Navidad y boda civil para Cathy, con aire de papelería de boda grabada. Se recorre sección por sección, tocando una flecha para continuar: una corona de pino y flores con los nombres en caligrafía que florece al abrir, cuenta regresiva, una carta, esferas de cristal que se encienden al tocarlas, promesas y dos anillos que se unen y un corazón de luces al final. La canción guía todo: hay un sello que se mantiene presionado y luces que laten al ritmo. Tonos vino, rubor y dorado. Tarjeta de boda, carta de amor.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3a0d1e">
+<style>
+@font-face{font-family:Vibes;font-weight:400;font-style:normal;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/great-vibes@5.3.1/files/great-vibes-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Playf;font-weight:500;font-style:normal;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5.3.1/files/playfair-display-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Lora;font-weight:400;font-style:normal;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/lora@5.3.1/files/lora-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Lora;font-weight:400;font-style:italic;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/lora@5.3.1/files/lora-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:Lora;font-weight:600;font-style:normal;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/lora@5.3.1/files/lora-latin-600-normal.woff2) format("woff2")}
+:root{color-scheme:only light;--wine:#3a0d1e;--deep:#2a0815;--blush:#f5dbd4;--paper:#fff8f4;--gold:#d9ae62;--oro:#8a5f1e;--ink:#3a0d1e;--script:Vibes,"Snell Roundhand",cursive;--tit:Playf,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+.pag{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:none;display:none;-webkit-overflow-scrolling:touch}
+.pag>section{min-height:100%}.pag.va{display:block;z-index:2;animation:entra .8s cubic-bezier(.2,.75,.2,1) both}.pag.sale{display:block;z-index:1}.pag.atras{animation-name:entraA}
+@keyframes entra{from{transform:translateY(100%)}to{transform:none}}@keyframes entraA{from{transform:translateY(-100%)}to{transform:none}}
+#volver{position:fixed;z-index:6;top:12px;left:12px;width:46px;height:46px;padding:0;border:1px solid #d9ae6288;border-radius:50%;background:var(--wine);color:#f6dfb4;display:grid;place-items:center;cursor:pointer}#volver[hidden]{display:none}#volver svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+#aviso{position:fixed;z-index:6;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);padding:9px 20px;border-radius:99px;background:#3a0d1ee6;color:#f6dfb4;font-size:15px;line-height:1.3;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .35s}#aviso.ve{opacity:1}
+.sig{background:var(--gold);border-color:var(--gold);color:var(--deep);box-shadow:0 8px 20px -8px #2a081599}.sig:disabled{opacity:.3;cursor:default}
+body{margin:0;background:var(--deep);color:var(--ink);font:400 18px/1.65 Lora,Georgia,serif;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+section{position:relative;min-height:100vh;min-height:100svh;display:grid;align-items:center;justify-items:center;padding:clamp(72px,10vh,120px) max(6vw,22px)}
+button,a{touch-action:manipulation}
+h2{font:500 clamp(34px,6vw,54px)/1.15 var(--tit);margin:0;text-align:center;text-wrap:balance}
+p{margin:0 0 .9em}
+.dark{background:radial-gradient(circle at 50% 30%,#561529,var(--wine) 45%,var(--deep));color:var(--paper)}
+.cta{font:600 18px Lora,Georgia,serif;min-height:56px;padding:10px 34px;transition:transform .2s,background .2s;border:1px solid var(--gold);border-radius:99px;background:var(--gold);color:var(--deep);cursor:pointer;box-shadow:inset 0 0 0 3px var(--gold),inset 0 0 0 4px #7a511b66}
+.cta:hover{background:#ecc987}.cta:active{transform:scale(.96)}
+.sig{flex:none;padding:0;cursor:pointer;transition:opacity .4s;width:56px;height:56px;border-radius:50%;border:1px solid #b98a3e;display:grid;place-items:center;color:inherit;margin-top:34px}.sig svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.8;animation:baja 1.8s ease-in-out infinite alternate}@keyframes baja{to{transform:translateY(4px)}}
+.ap{opacity:0;transform:translateY(22px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.ap.ya{opacity:1;transform:none}
+.rama{width:180px;display:block;margin:14px auto 0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+#music{position:fixed;z-index:6;top:12px;right:12px;min-height:44px;padding:4px 18px;border:1px solid #d9ae6288;border-radius:99px;background:var(--wine);color:#f6dfb4;font:400 16px Lora,Georgia,serif;cursor:pointer}
+#music{display:flex;align-items:center;gap:9px}#music svg{width:19px;fill:none;stroke:currentColor;stroke-width:1.7}#music[aria-pressed=true]{background:#d9ae62;color:#2a0815}
+@media(max-width:760px){#music{width:46px;height:46px;padding:0;justify-content:center}#music span{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#brillo{position:fixed;inset:0;z-index:4;pointer-events:none;opacity:0;background:radial-gradient(90% 46% at 50% 104%,#f0b95a,transparent 72%)}
+.sig{transition:opacity .8s,transform .8s}.sig.no{opacity:0!important;transform:translateY(14px);pointer-events:none;visibility:hidden}
+.toque{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="pino"><path d="M-6 0Q35 -9 82 -9" fill="none" stroke="#5b4030" stroke-width="2.4"/><path d="M0 -4.7l15 -15M0 -4.7l15 15M4 -3.7l15 -15M4 -3.7l15 15M8 -2.8l14 -14M8 -2.8l14 14M12 -2.0l14 -14M12 -2.0l14 14M16 -1.4l14 -13M16 -1.4l14 13M20 -0.9l13 -13M20 -0.9l13 13M24 -0.5l13 -12M24 -0.5l13 12M28 -0.2l13 -12M28 -0.2l13 12M32 -0.0l12 -11M32 -0.0l12 11M36 -0.0l12 -11M36 -0.0l12 11M40 -0.1l12 -11M40 -0.1l12 11M44 -0.3l11 -10M44 -0.3l11 10M48 -0.7l11 -10M48 -0.7l11 10M52 -1.1l11 -9M52 -1.1l11 9M56 -1.7l10 -9M56 -1.7l10 9M60 -2.4l10 -8M60 -2.4l10 8M64 -3.2l10 -8M64 -3.2l10 8M68 -4.2l9 -7M68 -4.2l9 7M72 -5.3l9 -7M72 -5.3l9 7" fill="none" stroke="#3f7560" stroke-width="2.1" stroke-linecap="round"/></g>
+<g id="euca" fill="#8fae9b"><path d="M0 0H76" stroke="#6d8c7a" stroke-width="1.6"/><ellipse cx="13" cy="-9" rx="9.4" ry="6.1" transform="rotate(-38 8 0)"/><ellipse cx="13" cy="9" rx="9.4" ry="6.1" transform="rotate(38 8 0)"/><ellipse cx="26" cy="-9" rx="8.5" ry="5.5" transform="rotate(-38 21 0)"/><ellipse cx="26" cy="9" rx="8.5" ry="5.5" transform="rotate(38 21 0)"/><ellipse cx="39" cy="-9" rx="7.6" ry="5.0" transform="rotate(-38 34 0)"/><ellipse cx="39" cy="9" rx="7.6" ry="5.0" transform="rotate(38 34 0)"/><ellipse cx="52" cy="-9" rx="6.6" ry="4.4" transform="rotate(-38 47 0)"/><ellipse cx="52" cy="9" rx="6.6" ry="4.4" transform="rotate(38 47 0)"/><ellipse cx="65" cy="-9" rx="5.7" ry="3.8" transform="rotate(-38 60 0)"/><ellipse cx="65" cy="9" rx="5.7" ry="3.8" transform="rotate(38 60 0)"/></g>
+<g id="oro"><path d="M0 0H78" stroke="#d9ae62" stroke-width="1.5"/><path d="M8 0q9 -3 15 -12q-12 2 -15 12M8 0q9 3 15 12q-12 -2 -15 -12M17 0q9 -3 15 -11q-12 2 -15 11M17 0q9 3 15 11q-12 -2 -15 -11M26 0q9 -3 15 -10q-12 2 -15 10M26 0q9 3 15 10q-12 -2 -15 -10M35 0q9 -3 15 -9q-12 2 -15 9M35 0q9 3 15 9q-12 -2 -15 -9M44 0q9 -3 15 -8q-12 2 -15 8M44 0q9 3 15 8q-12 -2 -15 -8M53 0q9 -3 15 -7q-12 2 -15 7M53 0q9 3 15 7q-12 -2 -15 -7M62 0q9 -3 15 -6q-12 2 -15 6M62 0q9 3 15 6q-12 -2 -15 -6" fill="#d9ae62"/></g>
+<g id="baya"><path d="M0 0l12-14M0 0l-14-8M0 0l2 17" stroke="#5b4030" stroke-width="2"/><g fill="#b3263f"><circle cx="13" cy="-15" r="7.5"/><circle cx="-15" cy="-9" r="7"/><circle cx="2" cy="18" r="8"/><circle cx="-2" cy="2" r="6.5"/></g><g fill="#f0a0a6"><circle cx="11" cy="-18" r="2"/><circle cx="-17" cy="-11" r="1.8"/><circle cx="0" cy="15" r="2.1"/></g></g>
+<g id="flor"><g fill="#dfa39c"><path transform="rotate(0)" d="M0 0C-25 -16 -25 -46 0 -43C25 -46 25 -16 0 0z"/><path transform="rotate(51)" d="M0 0C-25 -16 -25 -46 0 -43C25 -46 25 -16 0 0z"/><path transform="rotate(103)" d="M0 0C-25 -16 -25 -46 0 -43C25 -46 25 -16 0 0z"/><path transform="rotate(154)" d="M0 0C-25 -16 -25 -46 0 -43C25 -46 25 -16 0 0z"/><path transform="rotate(206)" d="M0 0C-25 -16 -25 -46 0 -43C25 -46 25 -16 0 0z"/><path transform="rotate(257)" d="M0 0C-25 -16 -25 -46 0 -43C25 -46 25 -16 0 0z"/><path transform="rotate(309)" d="M0 0C-25 -16 -25 -46 0 -43C25 -46 25 -16 0 0z"/></g><g fill="#efc0b7"><path transform="rotate(26)" d="M0 0C-22 -14 -22 -40 0 -37C22 -40 22 -14 0 0z"/><path transform="rotate(77)" d="M0 0C-22 -14 -22 -40 0 -37C22 -40 22 -14 0 0z"/><path transform="rotate(129)" d="M0 0C-22 -14 -22 -40 0 -37C22 -40 22 -14 0 0z"/><path transform="rotate(180)" d="M0 0C-22 -14 -22 -40 0 -37C22 -40 22 -14 0 0z"/><path transform="rotate(232)" d="M0 0C-22 -14 -22 -40 0 -37C22 -40 22 -14 0 0z"/><path transform="rotate(283)" d="M0 0C-22 -14 -22 -40 0 -37C22 -40 22 -14 0 0z"/><path transform="rotate(335)" d="M0 0C-22 -14 -22 -40 0 -37C22 -40 22 -14 0 0z"/></g><g fill="#f8d9d1"><path transform="rotate(8)" d="M0 0C-18 -11 -18 -31 0 -28C18 -31 18 -11 0 0z"/><path transform="rotate(68)" d="M0 0C-18 -11 -18 -31 0 -28C18 -31 18 -11 0 0z"/><path transform="rotate(128)" d="M0 0C-18 -11 -18 -31 0 -28C18 -31 18 -11 0 0z"/><path transform="rotate(188)" d="M0 0C-18 -11 -18 -31 0 -28C18 -31 18 -11 0 0z"/><path transform="rotate(248)" d="M0 0C-18 -11 -18 -31 0 -28C18 -31 18 -11 0 0z"/><path transform="rotate(308)" d="M0 0C-18 -11 -18 -31 0 -28C18 -31 18 -11 0 0z"/></g><g fill="#fdebe5"><path transform="rotate(30)" d="M0 0C-12 -7 -12 -21 0 -18C12 -21 12 -7 0 0z"/><path transform="rotate(102)" d="M0 0C-12 -7 -12 -21 0 -18C12 -21 12 -7 0 0z"/><path transform="rotate(174)" d="M0 0C-12 -7 -12 -21 0 -18C12 -21 12 -7 0 0z"/><path transform="rotate(246)" d="M0 0C-12 -7 -12 -21 0 -18C12 -21 12 -7 0 0z"/><path transform="rotate(318)" d="M0 0C-12 -7 -12 -21 0 -18C12 -21 12 -7 0 0z"/></g><g fill="#d9ae62"><circle cx="8.0" cy="0.0" r="1.8"/><circle cx="4.3" cy="6.7" r="1.8"/><circle cx="-3.3" cy="7.3" r="1.8"/><circle cx="-7.9" cy="1.1" r="1.8"/><circle cx="-5.2" cy="-6.1" r="1.8"/><circle cx="2.3" cy="-7.7" r="1.8"/><circle cx="7.7" cy="-2.2" r="1.8"/><circle r="3.4" fill="#b98a3e"/></g></g><linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#6d2f55"/><stop offset="1.0" stop-color="#f2b19b"/></linearGradient><linearGradient id="s2" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#f08f86"/><stop offset="1.0" stop-color="#fbd9a6"/></linearGradient><linearGradient id="s3" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#8fd0d6"/><stop offset="1.0" stop-color="#fbeccd"/></linearGradient><linearGradient id="s4" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#33294f"/><stop offset="1.0" stop-color="#d99bb0"/></linearGradient><linearGradient id="s5" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#6b1f38"/><stop offset="1.0" stop-color="#3a0d1e"/></linearGradient><clipPath id="cl"><circle cx="100" cy="100" r="97"/></clipPath><radialGradient id="vid" cx=".38" cy=".32" r=".72"><stop offset=".55" stop-color="#2a0815" stop-opacity="0"/><stop offset="1" stop-color="#2a0815" stop-opacity=".5"/></radialGradient></defs></svg>
+
+<style>
+#inicio{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(8px,4vw,64px);padding-block:64px 40px}
+.corona{width:min(100%,86vh,660px);overflow:visible}
+.corona text{font:400 100px var(--script);fill:#f3d291;text-anchor:middle}
+.lado{max-width:440px;justify-self:start}
+.lado h1{font:500 clamp(31px,4vw,48px)/1.16 var(--tit);margin:0 0 14px;text-wrap:balance}
+.lado p{font-size:19px;color:#f5dbd4}
+#cuenta{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;margin:20px 0 30px}
+#cuenta span{padding:0 18px;border-left:1px solid #d9ae6266;font-size:15px;line-height:1.3;text-align:center}#cuenta span:first-child{border:0;padding-left:0}
+#cuenta b{display:block;font:500 40px/1.15 var(--tit);font-variant-numeric:lining-nums tabular-nums;color:#f3d291}
+.luz{animation:luz 2.6s ease-in-out infinite alternate}.b{animation-delay:-1.3s}@keyframes luz{from{opacity:.25}to{opacity:1}}
+@media(max-width:760px){#inicio{grid-template-columns:minmax(0,1fr);align-content:center;gap:6px;padding:58px 20px 26px;text-align:center}.corona{width:min(100%,46vh)}.lado{justify-self:center}.lado h1{font-size:clamp(27px,7.8vw,34px);margin-bottom:10px}.lado p{font-size:17px;line-height:1.5;margin:0}#cuenta{justify-content:center;margin:14px 0 20px}#cuenta span,#cuenta span:first-child{padding:0 13px}#cuenta b{font-size:34px}.cta{width:min(100%,320px)}}
+.nace{animation:nace .9s both}@keyframes nace{from{opacity:0}to{opacity:1}}.corona text{animation:nace 1.4s 1.5s both}
+@media(max-width:760px) and (max-height:700px){.corona{width:min(100%,40vh)!important}#inicio{padding-top:50px}}
+</style>
+<section id="inicio" class="dark">
+<svg class="corona" viewBox="-20 -20 640 640" role="img" aria-label="Corona navideña de pino, flores y frutos rojos con los nombres Cathy y William"><use class="nace" style="animation-delay:0.38s" href="#pino" transform="translate(515 300) rotate(128) scale(0.99)"/><use class="nace" style="animation-delay:0.42s" href="#pino" transform="translate(519 341) rotate(87) scale(0.91)"/><use class="nace" style="animation-delay:0.46s" href="#pino" transform="translate(502 378) rotate(97) scale(0.88)"/><use class="nace" style="animation-delay:0.51s" href="#pino" transform="translate(480 412) rotate(88) scale(1.01)"/><use class="nace" style="animation-delay:0.55s" href="#pino" transform="translate(465 451) rotate(98) scale(1.03)"/><use class="nace" style="animation-delay:0.60s" href="#pino" transform="translate(429 471) rotate(181) scale(1.05)"/><use class="nace" style="animation-delay:0.64s" href="#pino" transform="translate(397 495) rotate(140) scale(1.04)"/><use class="nace" style="animation-delay:0.68s" href="#pino" transform="translate(361 514) rotate(130) scale(0.87)"/><use class="nace" style="animation-delay:0.73s" href="#pino" transform="translate(319 509) rotate(161) scale(1.03)"/><use class="nace" style="animation-delay:0.77s" href="#pino" transform="translate(280 521) rotate(203) scale(0.98)"/><use class="nace" style="animation-delay:0.82s" href="#pino" transform="translate(239 514) rotate(182) scale(1.04)"/><use class="nace" style="animation-delay:0.86s" href="#pino" transform="translate(204 493) rotate(172) scale(0.99)"/><use class="nace" style="animation-delay:0.90s" href="#pino" transform="translate(173 469) rotate(183) scale(1.06)"/><use class="nace" style="animation-delay:0.95s" href="#pino" transform="translate(143 443) rotate(214) scale(1.00)"/><use class="nace" style="animation-delay:0.99s" href="#pino" transform="translate(124 409) rotate(204) scale(0.97)"/><use class="nace" style="animation-delay:1.04s" href="#pino" transform="translate(92 381) rotate(287) scale(0.87)"/><use class="nace" style="animation-delay:1.08s" href="#pino" transform="translate(97 338) rotate(225) scale(0.91)"/><use class="nace" style="animation-delay:1.12s" href="#pino" transform="translate(75 300) rotate(236) scale(0.99)"/><use class="nace" style="animation-delay:1.17s" href="#pino" transform="translate(78 259) rotate(319) scale(0.98)"/><use class="nace" style="animation-delay:1.21s" href="#pino" transform="translate(97 221) rotate(277) scale(1.08)"/><use class="nace" style="animation-delay:1.26s" href="#pino" transform="translate(120 189) rotate(268) scale(0.94)"/><use class="nace" style="animation-delay:1.30s" href="#pino" transform="translate(148 161) rotate(350) scale(1.08)"/><use class="nace" style="animation-delay:1.35s" href="#pino" transform="translate(174 134) rotate(309) scale(1.06)"/><use class="nace" style="animation-delay:1.39s" href="#pino" transform="translate(208 115) rotate(372) scale(1.09)"/><use class="nace" style="animation-delay:1.43s" href="#pino" transform="translate(243 98) rotate(330) scale(0.98)"/><use class="nace" style="animation-delay:1.48s" href="#pino" transform="translate(281 91) rotate(341) scale(0.98)"/><use class="nace" style="animation-delay:0.02s" href="#pino" transform="translate(320 87) rotate(403) scale(0.98)"/><use class="nace" style="animation-delay:0.07s" href="#pino" transform="translate(358 98) rotate(394) scale(1.11)"/><use class="nace" style="animation-delay:0.11s" href="#pino" transform="translate(401 98) rotate(404) scale(1.15)"/><use class="nace" style="animation-delay:0.15s" href="#pino" transform="translate(424 135) rotate(383) scale(0.97)"/><use class="nace" style="animation-delay:0.20s" href="#pino" transform="translate(465 150) rotate(374) scale(0.86)"/><use class="nace" style="animation-delay:0.24s" href="#pino" transform="translate(478 190) rotate(456) scale(0.93)"/><use class="nace" style="animation-delay:0.29s" href="#pino" transform="translate(506 220) rotate(447) scale(1.10)"/><use class="nace" style="animation-delay:0.33s" href="#pino" transform="translate(510 261) rotate(405) scale(0.88)"/><use class="nace" style="animation-delay:0.38s" href="#euca" transform="translate(512 302) rotate(131) scale(0.95)"/><use class="nace" style="animation-delay:0.45s" href="#euca" transform="translate(506 363) rotate(65) scale(1.04)"/><use class="nace" style="animation-delay:0.52s" href="#euca" transform="translate(476 427) rotate(166) scale(1.02)"/><use class="nace" style="animation-delay:0.59s" href="#euca" transform="translate(431 465) rotate(99) scale(1.03)"/><use class="nace" style="animation-delay:0.69s" href="#euca" transform="translate(357 504) rotate(205) scale(0.85)"/><use class="nace" style="animation-delay:0.76s" href="#euca" transform="translate(293 523) rotate(140) scale(0.85)"/><use class="nace" style="animation-delay:0.84s" href="#euca" transform="translate(218 507) rotate(242) scale(0.95)"/><use class="nace" style="animation-delay:0.90s" href="#euca" transform="translate(179 471) rotate(173) scale(0.81)"/><use class="nace" style="animation-delay:0.99s" href="#euca" transform="translate(121 413) rotate(278) scale(0.98)"/><use class="nace" style="animation-delay:1.04s" href="#euca" transform="translate(92 375) rotate(208) scale(0.95)"/><use class="nace" style="animation-delay:1.12s" href="#euca" transform="translate(89 306) rotate(308) scale(0.98)"/><use class="nace" style="animation-delay:1.19s" href="#euca" transform="translate(95 247) rotate(243) scale(0.94)"/><use class="nace" style="animation-delay:1.29s" href="#euca" transform="translate(130 163) rotate(349) scale(0.87)"/><use class="nace" style="animation-delay:1.36s" href="#euca" transform="translate(186 122) rotate(285) scale(0.80)"/><use class="nace" style="animation-delay:1.42s" href="#euca" transform="translate(227 98) rotate(380) scale(0.82)"/><use class="nace" style="animation-delay:1.49s" href="#euca" transform="translate(290 86) rotate(315) scale(0.94)"/><use class="nace" style="animation-delay:0.06s" href="#euca" transform="translate(356 94) rotate(415) scale(1.02)"/><use class="nace" style="animation-delay:0.17s" href="#euca" transform="translate(440 132) rotate(358) scale(0.97)"/><use class="nace" style="animation-delay:0.23s" href="#euca" transform="translate(472 178) rotate(455) scale(0.81)"/><use class="nace" style="animation-delay:0.28s" href="#euca" transform="translate(507 217) rotate(386) scale(0.98)"/><use class="nace" style="animation-delay:0.41s" href="#oro" transform="translate(519 335) rotate(151) scale(0.81)"/><use class="nace" style="animation-delay:0.52s" href="#oro" transform="translate(479 424) rotate(67) scale(0.94)"/><use class="nace" style="animation-delay:0.63s" href="#oro" transform="translate(408 491) rotate(202) scale(0.90)"/><use class="nace" style="animation-delay:0.73s" href="#oro" transform="translate(315 521) rotate(118) scale(0.82)"/><use class="nace" style="animation-delay:0.84s" href="#oro" transform="translate(219 502) rotate(254) scale(1.02)"/><use class="nace" style="animation-delay:0.95s" href="#oro" transform="translate(137 449) rotate(170) scale(1.02)"/><use class="nace" style="animation-delay:1.06s" href="#oro" transform="translate(90 363) rotate(305) scale(1.04)"/><use class="nace" style="animation-delay:1.16s" href="#oro" transform="translate(82 265) rotate(221) scale(0.91)"/><use class="nace" style="animation-delay:1.27s" href="#oro" transform="translate(120 175) rotate(357) scale(1.07)"/><use class="nace" style="animation-delay:1.38s" href="#oro" transform="translate(191 108) rotate(272) scale(0.93)"/><use class="nace" style="animation-delay:1.48s" href="#oro" transform="translate(285 81) rotate(408) scale(1.06)"/><use class="nace" style="animation-delay:0.09s" href="#oro" transform="translate(381 98) rotate(324) scale(0.99)"/><use class="nace" style="animation-delay:0.20s" href="#oro" transform="translate(459 154) rotate(460) scale(0.97)"/><use class="nace" style="animation-delay:0.31s" href="#oro" transform="translate(509 237) rotate(375) scale(0.82)"/><use class="nace" style="animation-delay:0.91s" href="#baya" transform="translate(514 330) rotate(230) scale(1.00)"/><use class="nace" style="animation-delay:1.13s" href="#baya" transform="translate(401 491) rotate(358) scale(1.00)"/><use class="nace" style="animation-delay:1.28s" href="#baya" transform="translate(274 514) rotate(317) scale(1.00)"/><use class="nace" style="animation-delay:1.54s" href="#baya" transform="translate(97 374) rotate(262) scale(1.00)"/><use class="nace" style="animation-delay:1.73s" href="#baya" transform="translate(104 209) rotate(140) scale(1.00)"/><use class="nace" style="animation-delay:1.91s" href="#baya" transform="translate(219 100) rotate(265) scale(1.00)"/><use class="nace" style="animation-delay:0.77s" href="#baya" transform="translate(496 209) rotate(209) scale(1.00)"/><use class="nace" style="animation-delay:1.46s" href="#flor" transform="translate(133 440) rotate(31) scale(1.12)"/><use class="nace" style="animation-delay:1.37s" href="#flor" transform="translate(196 496) rotate(59) scale(0.86)"/><use class="nace" style="animation-delay:1.55s" href="#flor" transform="translate(86 365) rotate(6) scale(0.74)"/><use class="nace" style="animation-delay:0.70s" href="#flor" transform="translate(462 154) rotate(53) scale(1.00)"/><use class="nace" style="animation-delay:0.61s" href="#flor" transform="translate(397 100) rotate(2) scale(0.72)"/><use class="nace" style="animation-delay:0.78s" href="#flor" transform="translate(508 216) rotate(42) scale(0.66)"/><circle class="luz" cx="514" cy="322" r="2.5" fill="#ffe9b8"/><circle class="luz b" cx="506" cy="401" r="2.9" fill="#ffe9b8"/><circle class="luz" cx="455" cy="461" r="3.5" fill="#ffe9b8"/><circle class="luz b" cx="381" cy="482" r="2.2" fill="#ffe9b8"/><circle class="luz" cx="314" cy="502" r="3.1" fill="#ffe9b8"/><circle class="luz b" cx="246" cy="488" r="2.4" fill="#ffe9b8"/><circle class="luz" cx="157" cy="497" r="3.1" fill="#ffe9b8"/><circle class="luz b" cx="124" cy="419" r="3.4" fill="#ffe9b8"/><circle class="luz" cx="102" cy="349" r="3.1" fill="#ffe9b8"/><circle class="luz b" cx="106" cy="280" r="2.8" fill="#ffe9b8"/><circle class="luz" cx="87" cy="196" r="3.5" fill="#ffe9b8"/><circle class="luz b" cx="132" cy="126" r="2.7" fill="#ffe9b8"/><circle class="luz" cx="210" cy="98" r="2.6" fill="#ffe9b8"/><circle class="luz b" cx="287" cy="109" r="2.9" fill="#ffe9b8"/><circle class="luz" cx="366" cy="70" r="3.4" fill="#ffe9b8"/><circle class="luz b" cx="435" cy="114" r="3.5" fill="#ffe9b8"/><circle class="luz" cx="466" cy="188" r="2.4" fill="#ffe9b8"/><circle class="luz b" cx="506" cy="249" r="2.6" fill="#ffe9b8"/><text x="300" y="256">Cathy</text><text x="262" y="318" style="font:italic 400 32px Lora,Georgia,serif">y</text><text x="312" y="404" style="font-size:82px">William</text></svg>
+<div class="lado">
+<h1 id="tit">Nuestra última Navidad de novios</h1>
+<p id="sub">El martes 29 de diciembre, a las nueve de la mañana, usted será mi esposa.</p>
+<div id="cuenta" role="timer"><span><b id="dd">–</b>días</span><span><b id="hh">–</b>horas</span><span><b id="mm">–</b>min</span><span><b id="ss">–</b>seg</span></div>
+<button class="cta" id="abrir">Abrir su carta</button>
+</div>
+</section>
+
+<style>
+#sello{align-content:center;text-align:center;overflow:hidden}
+#sello h2{transition:opacity .5s;font-size:clamp(28px,5vw,42px);color:#f3d291;min-height:2.4em;display:grid;place-items:end center;max-width:15em}
+#sello p{min-height:3.4em;margin:12px 0 0;color:#f5dbd4;max-width:26em}
+#sobre{position:relative;width:min(84vw,440px,62vh);aspect-ratio:3/2;margin-top:clamp(34px,8vh,84px);perspective:900px}
+#sobre>svg,#tapa{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#tapa{transform-origin:50% 0;transition:transform .9s ease-in-out,z-index 0s .45s;z-index:2}#tapa path{transition:fill .1s .42s}.roto #tapa path{fill:#d9a398}
+#hojita{position:absolute;left:7%;right:7%;top:7%;height:80%;background:var(--paper);border:1px solid var(--gold);box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px #d9ae6288;transition:transform 1.5s .8s cubic-bezier(.4,0,.2,1);z-index:1;display:grid;place-items:center;font:400 clamp(40px,10vw,58px)/1 var(--script);color:#7c1f38}#hojita span{transition:opacity .4s}
+#sobre .frente{z-index:1}
+#lacre{position:absolute;z-index:3;left:50%;top:56%;width:132px;height:132px;margin:-66px 0 0 -66px;padding:0;border:0;background:none;border-radius:50%;cursor:pointer;transition:opacity .4s}
+#lacre svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}#lacre .cera{inset:19px;width:94px;height:94px}
+#aro{fill:none;stroke:#ffe3a3;stroke-width:4;stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%}
+.roto #lacre{opacity:0;pointer-events:none}.roto #tapa{transform:rotateX(178deg);z-index:0}.roto #hojita{transform:translateY(-101%)}#sobre.vuela #hojita{z-index:5;transform:translateY(-10%) scale(18);transition:transform 1s cubic-bezier(.6,0,.8,.4)}.vuela #hojita span{opacity:0}
+.pag.funde{animation:funde 1s both}@keyframes funde{from{opacity:0}to{opacity:1}}
+</style>
+<section id="sello" class="dark">
+<h2 id="s1t">Escuche un momento</h2>
+<p id="s1p" aria-live="polite">Esta canción es para usted. Ella va a abrir su carta.</p>
+<div id="sobre">
+<svg viewBox="0 0 300 200" aria-hidden="true"><rect width="300" height="200" rx="5" fill="#c98f86"/></svg>
+<div id="hojita"><span>Cathy</span></div>
+<svg class="frente" viewBox="0 0 300 200" aria-hidden="true"><path fill="#f0cfc6" d="M0 5L124 106Q150 122 176 106L300 5V195q0 5-5 5H5q-5 0-5-5z"/><path fill="#f8e1da" d="M3 199L128 100q22-14 44 0l125 99q-1 1-3 1H5q-1 0-2-1z"/><path fill="none" stroke="#d9ae62" stroke-width="1.2" d="M3 199L128 100q22-14 44 0l125 99"/></svg>
+<svg id="tapa" viewBox="0 0 300 200" aria-hidden="true"><path fill="#fbe9e3" stroke="#d9ae62" stroke-width="1.4" d="M2 1h296L168 114q-18 13-36 0z"/></svg>
+<button id="lacre" class="toque" aria-label="Sello de la carta: mantenga presionado para abrir" disabled><svg class="cera" viewBox="0 0 118 114" aria-hidden="true"><path fill="#8c1f3a" d="M60 4q14-3 23 7 15 1 19 15 12 9 9 24 7 13-2 25-1 15-15 20-8 13-23 11-12 9-25 1-15 1-22-12-14-6-14-21Q1 61 8 48 5 33 17 24 21 9 36 9 46 0 60 4z"/><circle cx="59" cy="54" r="37" fill="#a92c49"/><circle cx="59" cy="54" r="37" fill="none" stroke="#7c1f38" stroke-width="2"/><path fill="#f6d9cd" d="M59 77Q32 57 38 42q9-13 21 0 12-13 21 0 6 15-21 35z"/></svg><svg viewBox="0 0 132 132" aria-hidden="true"><circle cx="66" cy="66" r="62" fill="none" stroke="#d9ae6255" stroke-width="2"/><circle id="aro" cx="66" cy="66" r="62" pathLength="100" stroke-dasharray="0 200"/></svg></button>
+</div>
+</section>
+
+<style>
+.w{opacity:.09;transition:opacity .7s}.w.on{opacity:1}
+.firma{opacity:0;transition:opacity .8s}.firma.on{opacity:1}.firma span{clip-path:inset(-20% 100% -20% -10%)}.firma.on span{clip-path:inset(-20% -10% -20% -10%);transition:clip-path 2.4s .5s ease-in-out}
+#carta{background:var(--blush)}
+.hoja{position:relative;background:var(--paper);max-width:720px;width:100%;padding:clamp(48px,9vw,92px) clamp(30px,9vw,96px);box-shadow:0 2px 4px #3a0d1e14,0 30px 60px -20px #3a0d1e55}
+.hoja::before{content:"";position:absolute;inset:12px;border:1px solid var(--gold);outline:1px solid #d9ae6266;outline-offset:-5px;pointer-events:none}
+.hoja h2{text-align:left;font-size:clamp(34px,6vw,48px);color:#7c1f38;margin-bottom:20px}
+.hoja p{font-size:clamp(18px,2.2vw,20px);line-height:1.7}
+.firma{margin-top:30px}.firma span{display:block;font:400 56px/1.2 var(--script);color:#7c1f38}
+.esq{position:absolute;right:-26px;top:-34px;width:clamp(120px,24vw,190px);overflow:visible}
+@media(max-width:760px){.esq{right:-12px;top:-34px}#carta{padding-inline:16px}.hoja{padding:64px 30px 40px}.hoja::before{inset:9px}}
+</style>
+<section id="carta">
+<article class="hoja">
+<svg class="esq" viewBox="0 0 200 170" aria-hidden="true"><use href="#pino" transform="translate(130 60) rotate(172) scale(1.3)"/><use href="#pino" transform="translate(140 60) rotate(95) scale(1.3)"/><use href="#euca" transform="translate(130 60) rotate(145) scale(1.2)"/><use href="#oro" transform="translate(135 60) rotate(120) scale(1.3)"/><use href="#euca" transform="translate(140 60) rotate(70)"/><use href="#oro" transform="translate(130 50) rotate(195) scale(1.2)"/><use href="#baya" transform="translate(98 84)"/><use href="#flor" transform="translate(144 52)"/></svg>
+<h2>Mi Cathy</h2>
+<p>Hay personas que esperan la Navidad por los regalos. Yo este año ya tengo el mío, y lo recibo el martes 29, cuando pueda llamarla mi esposa.</p>
+<p>Desde 2023 hemos ido sumando lugares, viajes y días sencillos. Y en todos descubrí lo mismo: el sitio cambia, pero mi hogar es usted.</p>
+<p>Gracias por decirme que sí sobre una laguna congelada, en el fin del mundo. Gracias por su inteligencia, por su paciencia y por caminar a mi lado también en los días comunes.</p>
+<p>Esta es la última Navidad en que la llamo mi prometida. Disfrútela conmigo, porque todas las que siguen las viviremos como esposos.</p>
+<p class="firma">Suyo, siempre<span>William</span></p>
+</article>
+<button class="sig" data-ir="recuerdos" aria-label="Ir a nuestros recuerdos"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button>
+</section>
+
+<style>
+#recuerdos{background:var(--paper);align-content:center}
+#recuerdos h2{color:#7c1f38}
+#recuerdos ol{list-style:none;margin:0;padding:0;max-width:1240px;width:100%;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,30px)}
+#recuerdos li{text-align:center}#recuerdos li svg{width:100%;max-width:230px;display:block;margin:0 auto 16px;filter:none;transform-origin:50% 0;animation:mece 5s ease-in-out infinite alternate}
+#recuerdos li:nth-child(even){padding-top:56px}#recuerdos li:nth-child(even) svg{animation-delay:-2.5s}
+@keyframes mece{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+#recuerdos span{font-style:italic;font-size:17px;color:var(--oro);font-variant-numeric:lining-nums}
+#recuerdos h3{font:500 23px/1.25 var(--tit);margin:2px 0 8px}
+#recuerdos p{font-size:16.5px;line-height:1.55;margin:0}
+.nav{display:none}#recuerdos #desliza{font-size:16px;font-style:italic;color:var(--oro);margin:-8px 0 20px;min-height:1.6em;text-align:center}
+.bola{position:relative;display:block;width:100%;padding:0;border:0;background:none;color:inherit;cursor:pointer;border-radius:20px}
+.bola::before{content:"";position:absolute;left:50%;top:60%;width:min(100%,230px);aspect-ratio:1;transform:translate(-50%,-50%) scale(.5);border-radius:50%;background:radial-gradient(#f0b95a,#f0b95a00 68%);opacity:0;transition:transform 1.2s,opacity .5s}
+#recuerdos li:not(.luce) .bola svg{filter:sepia(.55) saturate(.45) brightness(1.08) contrast(.7);opacity:.6;animation:none}
+#recuerdos li.luce .bola::before{transform:translate(-50%,-50%) scale(1.45);opacity:.6}
+#recuerdos li h3,#recuerdos li p{opacity:0;transform:translateY(10px);transition:opacity .9s .25s,transform .9s .25s}#recuerdos li.luce h3,#recuerdos li.luce p{opacity:1;transform:none}
+@media(max-width:960px){#recuerdos{padding-inline:0}
+#recuerdos ol{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding:6px calc(50% - min(39vw,170px)) 26px}#recuerdos ol::-webkit-scrollbar{display:none}
+#recuerdos li,#recuerdos li:nth-child(even){flex:0 0 min(78vw,340px);scroll-snap-align:center;padding:0 24px 30px;background:#fff;border:1px solid #d9ae6288;border-radius:22px;box-shadow:0 14px 28px -14px #3a0d1e40}
+#recuerdos li svg{max-width:min(210px,30vh)}#recuerdos p{font-size:17px}#recuerdos h3{font-size:25px}
+@media(max-height:720px){#recuerdos{padding-block:66px 20px}#recuerdos h2{font-size:28px}#recuerdos>div:first-of-type{margin-bottom:12px!important}#recuerdos li svg{max-width:150px;margin-bottom:6px!important}#recuerdos li{padding-bottom:18px!important}#recuerdos .sig{margin-top:16px}}
+.nav{display:flex;align-items:center;gap:14px}.nav button{width:48px;height:48px;border-radius:50%;border:1px solid #b98a3e;background:none;color:#7c1f38;display:grid;place-items:center;cursor:pointer}.nav button:disabled{opacity:.3}.nav svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.8}
+#recuerdos #desliza{margin:-10px 0 12px}
+#pts{display:flex;gap:9px}#pts i{width:9px;height:9px;border-radius:9px;background:#d9b9b0;transition:.3s}#pts i.si{width:26px;background:#7c1f38}}
+</style>
+<section id="recuerdos">
+<div style="margin-bottom:26px"><h2>Nuestros recuerdos</h2><svg class="rama" viewBox="0 0 240 40" aria-hidden="true"><use href="#oro" transform="translate(132 20)"/><use href="#oro" transform="translate(108 20) scale(-1 1)"/><circle cx="120" cy="20" r="4" fill="#d9ae62"/></svg></div>
+<p id="desliza">Toque cada esfera para encenderla</p>
+<ol id="fila" tabindex="0" aria-label="Recuerdos, deslice para ver más"><li><button class="bola" aria-label="Encender la esfera: 2023"><svg viewBox="0 0 200 262" aria-hidden="true"><path d="M100 0v44" stroke="#c99a4c" stroke-width="1.6"/><path d="M88 58V46q0-4 4-4h16q4 0 4 4v12z" fill="#d9ae62"/><path d="M92 44v13M97 43v14M103 43v14M108 44v13" stroke="#a87a35" stroke-width="1.2"/><g transform="translate(6 56) scale(.94)"><g clip-path="url(#cl)"><path fill="url(#s1)" d="M0 0h200v200H0z"/><circle cx="142" cy="66" r="15" fill="#fff0cf"/><path fill="#8d4a63" d="M0 132l62-62 14 12 14-10 70 70v60H0z"/><path fill="#fff3ec" d="M62 70l-22 22 13-3 9 9 10-8 11 5 9-8-16-15z"/><path fill="#4c1b31" d="M0 142q100-22 200 0v60H0z"/><path fill="none" stroke="#e3bb74" stroke-width="3" d="M12 160C40 160 40 104 66 104s26 52 48 52 20-34 38-34 14 36 40 36"/><path stroke="#e3bb74" stroke-width="1.4" d="M28 151v40M44 122v69M66 104v87M88 124v67M104 152v39M132 141v50M152 122v69M170 145v46"/><circle cx="100" cy="100" r="98" fill="url(#vid)"/></g><circle cx="100" cy="100" r="97" fill="none" stroke="#d9ae62" stroke-width="2.5"/><path d="M30 78Q42 36 82 22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/></g></svg></button><div><span>2023</span><h3>Donde todo comenzó</h3><p>Vulqano Park, en Quito. Entré a un parque de diversiones y salí con el comienzo de mi vida entera.</p></div></li><li><button class="bola" aria-label="Encender la esfera: 2024"><svg viewBox="0 0 200 262" aria-hidden="true"><path d="M100 0v44" stroke="#c99a4c" stroke-width="1.6"/><path d="M88 58V46q0-4 4-4h16q4 0 4 4v12z" fill="#d9ae62"/><path d="M92 44v13M97 43v14M103 43v14M108 44v13" stroke="#a87a35" stroke-width="1.2"/><g transform="translate(6 56) scale(.94)"><g clip-path="url(#cl)"><path fill="url(#s2)" d="M0 0h200v200H0z"/><circle cx="66" cy="92" r="24" fill="#fff0cf"/><path fill="#3f8f92" d="M0 116h200v90H0z"/><path stroke="#bfe3dc" stroke-width="2" d="M30 128h62M52 138h46M20 148h40"/><path fill="#f3d3a8" d="M60 200q30-48 140-44v44z"/><path fill="none" stroke="#6d4030" stroke-width="7" d="M140 176q2-56-16-96"/><g fill="#2f6a55"><path d="M124 82q-34-20-60 10 34-12 60-10zM124 82q-22 6-32 42 18-26 32-42zM124 82q30-28 62-4-34-4-62 4zM124 82q32 2 42 42-20-28-42-42zM124 82q-14-32-42-34 26 14 42 34zM124 82q14-34 42-32-26 10-42 32z"/></g><circle cx="100" cy="100" r="98" fill="url(#vid)"/></g><circle cx="100" cy="100" r="97" fill="none" stroke="#d9ae62" stroke-width="2.5"/><path d="M30 78Q42 36 82 22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/></g></svg></button><div><span>2024</span><h3>El primer sello</h3><p>República Dominicana, con nuestros amigos. Yo ya sabía a quién quería a mi lado en todos los demás viajes.</p></div></li><li><button class="bola" aria-label="Encender la esfera: 2025"><svg viewBox="0 0 200 262" aria-hidden="true"><path d="M100 0v44" stroke="#c99a4c" stroke-width="1.6"/><path d="M88 58V46q0-4 4-4h16q4 0 4 4v12z" fill="#d9ae62"/><path d="M92 44v13M97 43v14M103 43v14M108 44v13" stroke="#a87a35" stroke-width="1.2"/><g transform="translate(6 56) scale(.94)"><g clip-path="url(#cl)"><path fill="url(#s3)" d="M0 0h200v200H0z"/><circle cx="136" cy="62" r="17" fill="#fff6df"/><path fill="#2f7f93" d="M0 118h200v90H0z"/><path fill="#5fb0b4" d="M0 144q25-10 50 0t50 0 50 0 50 0v60H0z"/><path fill="#a9dbd4" d="M0 172q25-10 50 0t50 0 50 0 50 0v40H0z"/><path fill="#fffaf5" d="M96 46v78H52zM102 60v64h34z"/><path fill="#6b2138" d="M50 130h96q-8 20-22 20H72q-14 0-22-20z"/><circle cx="100" cy="100" r="98" fill="url(#vid)"/></g><circle cx="100" cy="100" r="97" fill="none" stroke="#d9ae62" stroke-width="2.5"/><path d="M30 78Q42 36 82 22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/></g></svg></button><div><span>2025</span><h3>Solo usted y yo</h3><p>San Andrés. El mar era precioso, y aun así yo la miraba a usted.</p></div></li><li><button class="bola" aria-label="Encender la esfera: 2026"><svg viewBox="0 0 200 262" aria-hidden="true"><path d="M100 0v44" stroke="#c99a4c" stroke-width="1.6"/><path d="M88 58V46q0-4 4-4h16q4 0 4 4v12z" fill="#d9ae62"/><path d="M92 44v13M97 43v14M103 43v14M108 44v13" stroke="#a87a35" stroke-width="1.2"/><g transform="translate(6 56) scale(.94)"><g clip-path="url(#cl)"><path fill="url(#s4)" d="M0 0h200v200H0z"/><g fill="#fff"><circle cx="60" cy="42" r="1.8"/><circle cx="120" cy="30" r="1.5"/><circle cx="152" cy="58" r="1.8"/><circle cx="88" cy="58" r="1.2"/></g><path fill="#6d5479" d="M0 130l44-52 30 30 42-66 34 50 16-16 34 44v40H0z"/><path fill="#fff" d="M116 42L92 80l13-5 10 10 11-10 14 4zM44 78L28 98l12-3 8 6 11-8zM166 76l-10 11 11 5 8-2z"/><path fill="#cfe9ec" d="M0 130h200v70H0z"/><path fill="#fff" opacity=".75" d="M116 130l22 34-22 22-30-20zM30 130h30l-12 20z"/><path stroke="#fff" stroke-width="2" fill="none" d="M10 160l44-8 26 12M140 178l40-10"/><circle cx="100" cy="100" r="98" fill="url(#vid)"/></g><circle cx="100" cy="100" r="97" fill="none" stroke="#d9ae62" stroke-width="2.5"/><path d="M30 78Q42 36 82 22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/></g></svg></button><div><span>2026</span><h3>El sí en el hielo</h3><p>Laguna Esmeralda, Ushuaia. Estaba congelada, y su respuesta me abrigó para siempre.</p></div></li><li><button class="bola" aria-label="Encender la esfera: 29 de diciembre"><svg viewBox="0 0 200 262" aria-hidden="true"><path d="M100 0v44" stroke="#c99a4c" stroke-width="1.6"/><path d="M88 58V46q0-4 4-4h16q4 0 4 4v12z" fill="#d9ae62"/><path d="M92 44v13M97 43v14M103 43v14M108 44v13" stroke="#a87a35" stroke-width="1.2"/><g transform="translate(6 56) scale(.94)"><g clip-path="url(#cl)"><path fill="url(#s5)" d="M0 0h200v200H0z"/><g fill="none" stroke="#e8c27c" stroke-width="8"><circle cx="80" cy="112" r="34"/><circle cx="120" cy="112" r="34"/><path d="M99 84.500A34 34 0 0 1 114 112"/></g><path fill="#fff8f2" d="M109 62h22l8 9-19 17-19-17z"/><path fill="#f3c8bd" d="M112 71h16l-8 16z"/><circle cx="100" cy="100" r="98" fill="url(#vid)"/></g><circle cx="100" cy="100" r="97" fill="none" stroke="#d9ae62" stroke-width="2.5"/><path d="M30 78Q42 36 82 22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/></g></svg></button><div><span>29 de diciembre</span><h3>La firma</h3><p>Registro Civil de Guayaquil. Dos firmas y un solo camino.</p></div></li></ol>
+<div class="nav"><button id="ant" aria-label="Recuerdo anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div id="pts" aria-hidden="true"></div><button id="sgt" aria-label="Recuerdo siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<button class="sig" data-ir="promesas" aria-label="Ir a las promesas"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button>
+</section>
+
+<style>
+#promesas{align-content:center;text-align:center}
+#promesas h2{color:#f3d291}
+#promesas ul{list-style:none;padding:0;margin:44px 0 0;max-width:1040px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px clamp(36px,7vw,96px)}
+#promesas li{opacity:0;transform:translateY(18px);transition:opacity 1s,transform 1s}#promesas li.on{opacity:1;transform:none}
+#pulso{position:sticky;bottom:18px;margin-top:22px;display:grid;justify-items:center;gap:8px}#pulso[hidden]{display:none}#pulso p{margin:0;padding:2px 16px;border-radius:99px;background:#2a0815cc;font-size:16px;color:#f3d291}
+#corazon{width:84px;height:84px;padding:12px;border:1px solid #d9ae6266;border-radius:50%;background:#2a0815;cursor:pointer;transition:opacity .4s}#corazon svg{width:100%;display:block}#corazon:disabled{opacity:.45}
+#promesas b{display:block;font:500 clamp(25px,3.4vw,32px)/1.25 var(--tit);margin-bottom:10px}
+#promesas li{color:#f5dbd4;text-wrap:balance}#promesas b{color:var(--paper)}
+@media(max-width:700px){#promesas ul{grid-template-columns:minmax(0,1fr);gap:0;margin-top:18px}#promesas li{padding:22px 0}#promesas li+li{border-top:1px solid #d9ae6255}}
+</style>
+<section id="promesas" class="dark">
+<div><h2>Yo le prometo</h2><svg class="rama" viewBox="0 0 240 40" aria-hidden="true"><use href="#oro" transform="translate(132 20)"/><use href="#oro" transform="translate(108 20) scale(-1 1)"/><circle cx="120" cy="20" r="4" fill="#d9ae62"/></svg></div>
+<ul>
+<li><b>Un hogar en paz</b>Que en nuestra casa siempre encuentre calma, respeto y alguien que la escuche.</li>
+<li><b>Elegirla cada día</b>No solo en las fechas bonitas, también en los lunes cansados.</li>
+<li><b>Seguir viajando</b>Que siempre haya un próximo lugar esperándonos a los dos.</li>
+<li><b>Crecer con usted</b>Cuidar sus sueños como míos y celebrar cada uno de sus logros.</li>
+</ul>
+<div id="pulso"><p id="pp" aria-live="polite">Toque el corazón. Late con la canción.</p><button id="corazon" aria-label="Revelar la siguiente promesa"><svg viewBox="0 0 100 92" aria-hidden="true"><path fill="#b3263f" d="M50 90Q-8 48 6 18 24-10 50 16 76-10 94 18q14 30-44 72z"/><path fill="none" stroke="#f3a9ad" stroke-width="5" stroke-linecap="round" d="M16 32q2-14 14-16"/></svg></button></div>
+<button class="sig" data-ir="final" aria-label="Ir al final"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button>
+</section>
+
+<style>
+#final{background:var(--blush);text-align:center;align-content:center}
+#final h2{color:#7c1f38}
+.fecha{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:clamp(12px,3vw,30px);max-width:640px;width:100%;margin:26px 0 8px;font-size:clamp(17px,3vw,22px)}
+.fecha span{border-block:1px solid #a8772c;padding:8px 2px 11px}
+.fecha b{font:500 clamp(84px,17vw,136px)/1 var(--tit);font-variant-numeric:lining-nums;color:#7c1f38;padding-bottom:.08em}
+#final p{max-width:32em}#anillos{width:min(230px,56vw);margin:0 0 14px;overflow:visible}
+#acepto{position:relative;overflow:hidden}#acepto span{position:relative}#lleno{position:absolute;inset:0;background:#f7dfa9;transform:scaleX(0);transform-origin:0 50%}#ayuda{font-size:16px;margin:0 0 12px}@media(max-height:700px){#final{padding-block:58px 24px}.fecha{margin-top:12px}#anillos{width:150px;margin-bottom:8px}}#final .hecho{visibility:hidden}
+#resp{font:500 clamp(25px,5vw,36px)/1.3 var(--tit);color:#7c1f38;min-height:2.6em;margin:10px 0 0!important;text-wrap:balance}
+</style>
+<section id="final">
+<h2>Nos casamos</h2>
+<div class="fecha"><span>martes</span><b>29</b><span>diciembre</span></div>
+<p>A las nueve de la mañana, en el Registro Civil de Guayaquil</p>
+<svg class="rama" viewBox="0 0 240 40" aria-hidden="true"><use href="#oro" transform="translate(132 20)"/><use href="#oro" transform="translate(108 20) scale(-1 1)"/><circle cx="120" cy="20" r="4" fill="#d9ae62"/></svg>
+<p style="margin:14px 0 20px"><i>Y en mayo de 2027, nuestro segundo capítulo: el altar.</i></p>
+<svg id="anillos" viewBox="0 0 240 118" aria-hidden="true"><defs><linearGradient id="au" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3d591"/><stop offset=".5" stop-color="#c8953f"/><stop offset="1" stop-color="#8a5f1e"/></linearGradient></defs><g fill="none" stroke="url(#au)" stroke-width="8"><circle id="an1" cx="98" cy="72" r="36"/><g id="an2"><circle cx="142" cy="72" r="36"/><path fill="#fff" stroke="#c8953f" stroke-width="1.5" d="M131 17h22l8 9-19 15-19-15z"/></g><path id="cruce" opacity="0" d="M119.500 43A36 36 0 0 1 134 72"/></g></svg>
+<p id="ayuda">Mantenga presionado hasta unir los anillos</p>
+<button class="cta toque" id="acepto"><i id="lleno"></i><span>Sí, acepto</span></button>
+<p id="resp" aria-live="polite"></p>
+<button class="sig" data-ir="cierre" aria-label="Ver el último regalo"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></button>
+</section>
+
+<style>
+#final .sig{margin-top:12px}
+#cierre{align-content:center;text-align:center;gap:clamp(18px,4vh,36px)}
+#luces{width:min(88vw,56vh,520px);aspect-ratio:1/.92;display:grid;place-content:center;padding-top:3%;font:400 clamp(36px,min(10.4vw,6.4vh),62px)/1 var(--script);color:#f3d291}
+#luces i{font:italic 400 22px/1.3 Lora,Georgia,serif}
+#cierre h2{font-size:clamp(27px,5vw,42px)}#cierre p{margin:10px 0 0;color:#f5dbd4}
+#luces,#cierre .fin{opacity:0;transition:opacity 1.8s 1.6s}#cierre .fin{transition-delay:3.2s}#cierre.on #luces,#cierre.on .fin{opacity:1}
+#otra{margin-top:22px;min-height:46px;padding:8px 22px;border:1px solid #d9ae6288;border-radius:99px;background:none;color:#f3d291;font:400 16px Lora,Georgia,serif;cursor:pointer}
+</style>
+<section id="cierre" class="dark">
+<div id="luces"><span>Cathy</span><i>y</i><span>William</span></div>
+<div class="fin"><h2>Feliz Navidad, mi amor</h2><p id="fp">Nos vemos el martes, donde empieza el resto de nuestra vida.</p><button id="otra">Vivirlo otra vez</button></div>
+</section>
+
+<button id="volver" aria-label="Volver a la sección anterior" hidden><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></button>
+<div id="aviso" aria-hidden="true">Siga leyendo</div>
+<!-- La canción está en musica/cancion.mp3. Las luces usan ENERGIA y PULSOS (más abajo), medidos en esta canción -->
+<audio id="cancion" src="musica/cancion.mp3" loop preload="auto"></audio>
+<div id="brillo" aria-hidden="true"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<button id="music" aria-pressed="false" aria-label="Poner música"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg><span>Poner música</span></button>
+<script>
+{
+const $=i=>document.getElementById(i);
+/* Cuenta regresiva: hora de Guayaquil */
+const BODA=Date.parse('2026-12-29T09:00:00-05:00');
+const contar=()=>{const q=Math.floor((BODA-Date.now())/1000);
+ if(q<=0){$('tit').textContent='Cathy, ya es mi esposa';$('sub').textContent='Desde el 29 de diciembre de 2026, y para toda la vida.';$('cuenta').style.display='none';clearInterval(reloj);return}
+ $('dd').textContent=Math.floor(q/86400);$('hh').textContent=Math.floor(q/3600)%24;$('mm').textContent=Math.floor(q/60)%60;$('ss').textContent=q%60};
+const reloj=setInterval(contar,1000);contar();
+
+/* Música: archivo musica/cancion.mp3 */
+const au=$('cancion');let quiere=false;
+const musica=q=>{quiere=q;if(q)au.play().catch(()=>pinta());else au.pause()};
+const pinta=()=>{const on=!au.paused,t=on?'Pausar música':'Poner música';$('music').lastElementChild.textContent=t;$('music').setAttribute('aria-label',t);$('music').setAttribute('aria-pressed',on)};
+au.addEventListener('play',pinta);au.addEventListener('pause',pinta);
+$('music').onclick=()=>musica(au.paused);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)au.pause();else if(quiere)au.play().catch(()=>{})});
+
+/* La canción medida: energía cada 0,1 s y distancia entre pulsos (centésimas, base 36) */
+const ENERGIA='00001111122223322222233323332333222222322233323332222212221111111111377898fjhgeaa9875666777beegib66ellfbhg548knmg935ad97965322227mkijowwwxwkb879b969bc669db67ccbaaaccbdda8538kfecacigga7ctytjliapqqc8ed65b9776544ghgeccivrhlceed9976begc7b9557abda7543336jrsrnfadfa78elhb7a75aec8afb55bdlojjfdb964avyywpddaegfddc79879c857hibcllmggecbaabba9abhjgefmqkjnkhjjacuvtrlhqpsqmoqomnmmmljhhghjhgghiiklh78ca74323fxyyywskostlhecdca97666554drsspebcca9ba9a997666798777665433322211124789875466446768865558765547747721000000029gggfggedddccfeccbbcddddddeegggfffdhihijhjhedgeefmnljnlkmkcgkjcellefmkhnquwxntuuprqpmqkmrleiwvkfekgceldbattqhmgbbiecipigknjhkqifhngfemhfjmjjjsolhqpplrmnqtmjmqjknojhgnkkmrpllqopqspnjqjnnpjilnifglheclfggpppoqjfjnmkgmfilmggmphgnrhfflfdckihgpiinojhqthhjmjlprhhmoiikmifcjhhisnjjturipjhloihiohikmjjkngiopnmkokouvqljpmjjokimpjnlomhdnrqsuqplqlienmhemhfkolkorpqppmiiokijqprltpjglljgnkmyvjkprjimpmmimhhnromnuromplnwslmnqorruqojmgbdlfflvxuospnlrnifutoiqmjistutspjgpprnsnlmokmknjilnjilnkjinhediecekfbfqptqvuqormqrrooekgnpncipocmuxvouxvuookihlmgelegihebiqhddjfdildcispigqieilkjhpkhgkgpvohgmpkhjnhgmnijotllksooqpjloqkmutknrnihjoknqutmmsmmnqoklqlknpkjlnjppqmggmkposopjohfjlhegpighjedknjfhkgfjmfdfligjpkhlohkrshjlljhmqjjpnifjmggijggmtprqpolmoiipqnpsujjnnhjomghlonqosmilsnnmqlnoollonlpsunggnmqorpniqngepoikqifhmlkmpmpqrokkpjioxvvmplqpqmhhoihjolmwtkortomknmptsrmquskjroowtjkmooqtvrqlkgjmumlryywptqonrohiwsniqpjjwvvvtujinqrlqrlmpjhiniflompnpngjpjhgkebekggirtrwvttsvmosywwuxrrtsoqqqryyytooywpmmfhryyxnoktqkfillhknpkfgllljrpmlqovwrhinroswwtwwxusqunlmsmjkigfkoljpvqmqmhmsvsqnmglnpjhnqiikutmkojmoqlilqswyyyvustuvyyvsrqnlonknrpoorknqqkstuojlpmkmppvxytoqvsmnolqmmjnqojpusmrurnosqmmllginurptrlgjyyxxyuwsvqnruqpqyyyyxvuqsujmxxwwyvxvvpuvwmsvoqspwsqtxwtvxvslokfekkihlehlfcmuoecehdcjkdagqngjohluvtlnofikieelmhosroqsoiijjgjqvljkstnookknqkpqqgkoniknlhlpwxtnqmprqmkopklqmikqojlrrkgirqprtprnnlefnlhhlehlommqsomprokmojimssqnpjilljfiokposnlrqlnqplpqonllnmrtomsrpjntplorrqnrrpoljhhlqjmpvuqoqnjlnjchookjolfnuqqqstromlsuqtmmkknlnnnjhffgeaknoflqtnnosqmonjemuqrttqsrqnlqqnnqqlnqsngkroorutrstpmpplnrsroprnkqsmrvsrotrpmlrrnpuromnompvtlnnpknponrrpjnnljprrnstmlooklrrnnosmmpsqsursssqnlsttpntsutsnnrvtllrtnpolikniijhecdfedijgiijgghhecefeededcdedbbcb9abb99ba99a98ab9789988a98987787767776886777667756675567666666555556655654444345434443444334323322233232222221222222212211222222111111111011100100000000000000000000000000000000000000000000000000000000000000000000000000';
+const PULSOS=(()=>{let t=0;return '15 2c 2e 29 2e 2c 25 25 25 25 25 25 29 2e 2l 27 20 2e 2e 2e 29 2e 2g 29 2c 29 27 29 27 2c 2c 2j 20 2g 27 29 29 22 25 29 29 29 29 2n 29 27 27 29 29 2c 25 27 2c 25 2c 29 2e 25 27 25 25 27 27 29 27 27 29 25 29 1v 27 2l 29 27 27 29 27 29 27 29 27 27 29 29 27 29 27 27 29 27 29 27 27 29 27 29 29 27 27 27 29 29 27 27 29 27 29 27 29 27 29 27 27 29 27 29 27 29 27 29 27 27 29 27 29 29 27 27 29 27 27 27 29 27 29 27 29 27 29 27 29 27 29 27 27 29 29 27 27 29 27 27 29 29 27 27 29 27 29 27 29 27 29 27 27 29 27 29 27 27 29 29 27 29 27 27 29 27 27 29 29 27 29 27 27 29 27 29 27 27 29 27 29 27 29 27 29 27 27 29 27 29 27 29 27 29 27 27 29 27 29 27 29 27 29 27 29 27 27 29 27 29 27 27 29 27 29 29 27 27 29 27 29 27 27 29 29 27 29 27 27 29 27 29 27 27 2c 27 27 29 29 25 29 27 27 29 27 29 27 29 27 27 29 27 29 27 29 27 29 27 27 29 27 29 29 27 27 29 27 29 27 29 27 29 27 27 29 27 29 27 29 27 27 29 27 29 27 27'.split(' ').map(v=>(t+=parseInt(v,36))/100)})();
+const ENTRA=6.8,SUBE=54.3,REPOSO=43.6;
+let energia=0,golpe=0,nPulso=-1,tAntes=0;const tareas=new Set(),alPulso=new Set();
+const mide=()=>{const t=au.currentTime,on=!au.paused;let a=0,b=PULSOS.length-1;while(a<b){const m=(a+b+1)>>1;PULSOS[m]<=t?a=m:b=m-1}
+ const e=on?parseInt(ENERGIA[Math.floor(t*10)]||'0',36)/35:0;energia+=(e-energia)*.15;
+ const d=t-PULSOS[a];golpe=on&&d>=0&&d<1?Math.exp(-d*5)*(.35+.65*e):0;
+ if(on&&d>=0&&a!==nPulso){nPulso=a;alPulso.forEach(f=>f(e))}
+ if(on&&tAntes<SUBE&&t>=SUBE&&t-tAntes<2)sube();tAntes=t};
+
+/* Corazón de luces del cierre: las chispas llegan de toda la pantalla y laten con la canción */
+let nace=-1;const LUZ=Array.from({length:150},(_,i)=>{const a=i/150*2*Math.PI;return{x:16*Math.sin(a)**3/17,y:-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))/17,ox:Math.random(),oy:Math.random(),d:Math.random()*1.4,r:1.3+Math.random()*2.2,f:Math.random()*6}});
+const corazonLuz=t=>{const b=$('luces').getBoundingClientRect(),R=b.width*.5*(1+golpe*.06),X=b.left+b.width/2,Y=b.top+b.height*.47;
+ for(const p of LUZ){let k=Math.max(0,Math.min(1,((t-nace)/1000-p.d)/2.2));k=1-(1-k)**3;const px=p.ox*W+(X+p.x*R-p.ox*W)*k,py=p.oy*H+(Y+p.y*R-p.oy*H)*k;
+  x.globalAlpha=(.25+.75*k)*(.6+.4*Math.sin(t/500+p.f));x.fillStyle='#ffdf9c';x.beginPath();x.arc(px,py,p.r*(1+golpe*.7),0,7);x.fill();x.globalAlpha*=.16;x.beginPath();x.arc(px,py,p.r*4,0,7);x.fill()}};
+
+/* Nieve fina y corazones */
+const c=$('snow'),x=c.getContext('2d'),quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;let W,H,oro=[];
+const talla=()=>{const r=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*r;c.height=H*r;x.setTransform(r,0,0,r,0,0)};talla();addEventListener('resize',talla);
+const F=Array.from({length:W<700?24:38},()=>({x:Math.random(),y:Math.random(),r:.7+Math.random()*1.5,s:Math.random()*6}));
+const fiesta=n=>{if(!quieto)for(let i=0;i<n;i++)oro.push({x:Math.random()*W,y:-20-Math.random()*H*.8,a:(Math.random()-.5)*1.2,b:1.6+Math.random()*2.6,r:4+Math.random()*6,c:['#d9ae62','#b3263f','#e29a9c','#7c1f38'][i%4]})};
+const chispas=(X,Y,n)=>{if(!quieto)for(let i=0;i<n;i++){const g=Math.random()*6.3,v=1+Math.random()*5;oro.push({x:X,y:Y,a:Math.cos(g)*v,b:Math.sin(g)*v-1.5,g:.07,r:1.5+Math.random()*3,p:1,c:['#f7dfa9','#d9ae62','#e29a9c'][i%3]})}};
+const centro=e=>{const b=e.getBoundingClientRect();return[b.left+b.width/2,b.top+b.height/2]};
+const sube=()=>{if(ya>1){fiesta(60);chispas(W*.2,H*.9,40);chispas(W*.8,H*.9,40)}};
+const corazon=(X,Y,r)=>{x.beginPath();x.moveTo(X,Y+r);x.bezierCurveTo(X-r*2,Y-r*.4,X-r*.8,Y-r*1.5,X,Y-r*.4);x.bezierCurveTo(X+r*.8,Y-r*1.5,X+r*2,Y-r*.4,X,Y+r);x.fill()};
+const cuadro=t=>{x.clearRect(0,0,W,H);x.fillStyle=energia>.12?'#f3cf8a':'#fff';x.globalAlpha=Math.min(.95,.32+energia*.35+golpe*.4);
+ for(const f of F){f.y+=f.r*(.4-energia*1.1)/H;if(f.y>1.02)f.y=-.02;if(f.y<-.03)f.y=1.01;x.beginPath();x.arc(f.x*W+Math.sin(t/1800+f.s)*14,f.y*H,f.r*(1+golpe*.9),0,7);x.fill()}
+ if(nace>0&&pg[ya].firstElementChild.id==='cierre')corazonLuz(t);
+ x.globalAlpha=.9;oro=oro.filter(p=>p.y<H+20);for(const p of oro){p.x+=p.a+Math.sin(t/500+p.r)*.6;p.y+=p.b;if(p.g)p.b+=p.g;x.fillStyle=p.c;if(p.p){x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}else corazon(p.x,p.y,p.r)}
+ requestAnimationFrame(cuadro)};
+if(!quieto)requestAnimationFrame(cuadro);
+/* Carrusel de recuerdos en celular */
+const fila=$('fila'),it=[...fila.children],P=it.map(()=>$('pts').appendChild(document.createElement('i')));let pos=0;
+const marca=()=>{const m=fila.scrollLeft+fila.clientWidth/2;pos=it.reduce((b,e,i)=>Math.abs(e.offsetLeft-fila.offsetLeft+e.offsetWidth/2-m)<Math.abs(it[b].offsetLeft-fila.offsetLeft+it[b].offsetWidth/2-m)?i:b,0);P.forEach((e,i)=>e.className=i===pos?'si':'');$('ant').disabled=!pos;$('sgt').disabled=pos===it.length-1};
+const ir=i=>{const e=it[Math.max(0,Math.min(it.length-1,i))];fila.scrollTo({left:e.offsetLeft-fila.offsetLeft+e.offsetWidth/2-fila.clientWidth/2,behavior:quieto?'auto':'smooth'})};
+fila.addEventListener('scroll',marca,{passive:true});$('ant').onclick=()=>ir(pos-1);$('sgt').onclick=()=>ir(pos+1);
+fila.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();ir(pos+d)}};marca();
+
+/* Aparición suave al bajar */
+if(!quieto&&'IntersectionObserver'in window){const ve=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('ya');ve.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+ document.querySelectorAll('.hoja,section:not(#inicio):not(#cierre) h2,#recuerdos ol,#promesas ul,.fecha').forEach(e=>{if(!e.closest('.hoja')||e.matches('.hoja')){e.classList.add('ap');ve.observe(e)}})}
+
+/* Motor: todo lo que late o se llena pasa por aquí */
+const late=['lacre','corazon','anillos'].map($);let antes=performance.now();
+const motor=t=>{const dt=Math.min(.1,(t-antes)/1000);antes=t;mide();tareas.forEach(f=>f(dt));
+ if(!quieto){$('brillo').style.opacity=au.paused?0:Math.min(.42,energia*.22+golpe*.2);late.forEach(e=>e.style.scale=1+golpe*.1)}
+ requestAnimationFrame(motor)};requestAnimationFrame(motor);
+const vibra=m=>{try{navigator.vibrate&&navigator.vibrate(m)}catch(e){}};
+/* Mantener presionado: avanza mientras el dedo sigue, retrocede si lo suelta */
+const mantener=(b,seg,avance,listo)=>{let v=0,on=false,fin=false;
+ const si=e=>{if(b.disabled||fin)return;if(e.pointerId!=null)try{b.setPointerCapture(e.pointerId)}catch(_){}on=true;vibra(15)},no=()=>on=false;
+ b.addEventListener('pointerdown',si);['pointerup','pointercancel','lostpointercapture','blur'].forEach(n=>b.addEventListener(n,no));
+ b.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();if(!e.repeat)si(e)}});b.addEventListener('keyup',no);b.addEventListener('contextmenu',e=>e.preventDefault());
+ tareas.add(dt=>{if(fin||(!on&&!v))return;v=Math.max(0,Math.min(1,v+(on?dt/seg:-dt/1.2)));avance(v,on);if(v===1){fin=true;listo()}})};
+
+/* Secciones: solo se avanza con las flechas, y la flecha aparece cuando la sección termina */
+const pg=[...document.querySelectorAll('body>section')].map(e=>{const d=document.createElement('div');d.className='pag';e.before(d);d.append(e);return d});
+const lugar=i=>pg.findIndex(d=>d.firstElementChild.id===i),listo={},entrar={};
+let ya=0,mueve=false,tocado=0;
+document.querySelectorAll('.sig').forEach(b=>b.classList.add('no'));
+const baja=(e,bl)=>e.scrollIntoView({block:bl||'end',behavior:quieto?'auto':'smooth'});
+const abreFlecha=id=>{if(listo[id])return;listo[id]=true;const b=$(id).querySelector('.sig');b.classList.remove('no');if(pg[ya].contains(b)&&performance.now()-tocado>2500)pg[ya].scrollTo({top:pg[ya].scrollHeight,behavior:quieto?'auto':'smooth'});revisa()};
+const revisa=()=>{const d=pg[ya],falta=d.scrollHeight-d.clientHeight-d.scrollTop>70;$('aviso').classList.toggle('ve',!mueve&&!!listo[d.firstElementChild.id]&&falta)};
+const pasa=n=>{if(mueve||n===ya||!pg[n])return;const a=pg[ya],d=pg[n],atr=n<ya;mueve=true;ya=n;a.classList.remove('va','atras');a.classList.add('sale');d.classList.toggle('atras',atr);d.classList.toggle('funde',!atr&&['sello','final'].includes(a.firstElementChild.id));d.classList.add('va');d.scrollTop=0;$('volver').hidden=!n;
+ const id=d.firstElementChild.id;if(id==='recuerdos')marca();revisa();
+ setTimeout(()=>{a.classList.remove('sale');mueve=false;revisa();const h=d.querySelector('h1,h2');h.tabIndex=-1;h.style.outline='none';h.focus({preventScroll:true});if(entrar[id]){entrar[id]();delete entrar[id]}},quieto?0:820)};
+pg[0].classList.add('va');pg[0].style.animation='none';
+pg.forEach(d=>{d.addEventListener('scroll',revisa,{passive:true});['touchmove','wheel'].forEach(n=>d.addEventListener(n,()=>tocado=performance.now(),{passive:true}))});addEventListener('resize',()=>{marca();revisa()});
+document.querySelectorAll('[data-ir]').forEach(b=>b.onclick=()=>pasa(lugar(b.dataset.ir)));
+$('volver').onclick=()=>pasa(pg[ya].firstElementChild.id==='carta'?0:ya-1);
+$('abrir').onclick=()=>{if(!listo.sello&&au.currentTime>0&&!sonando)au.currentTime=0;musica(true);sonando=true;pg[0].style.animation='';pasa(lugar(listo.sello?'carta':'sello'))};
+let sonando=false;
+
+/* 1. El sello: la canción lo llena hasta que entra la melodía; después lo abre ella */
+const aro=v=>$('aro').setAttribute('stroke-dasharray',v*100+' 200');
+{let reloj=0;const espera=dt=>{if(pg[ya].firstElementChild.id!=='sello')return;reloj+=dt;const v=au.currentTime>.2?au.currentTime/ENTRA:Math.max(0,reloj-6)/4;aro(Math.min(1,v));
+ if(v>=1){tareas.delete(espera);aro(0);$('lacre').disabled=false;$('s1t').textContent='Ahora, abra su carta';$('s1p').textContent='Ponga el dedo sobre el sello y no lo suelte.';chispas(...centro($('lacre')),24);vibra(30)}};tareas.add(espera)}
+mantener($('lacre'),2.4,(v,on)=>{aro(v);$('s1p').textContent=on?'No lo suelte...':v>0?'Un poquito más. Vuelva a mantenerlo presionado.':'Ponga el dedo sobre el sello y no lo suelte.';if(on&&Math.random()<v*.5)chispas(...centro($('lacre')),2)},
+ ()=>{listo.sello=true;vibra([40,60,90]);chispas(...centro($('lacre')),90);$('sobre').classList.add('roto');$('s1t').style.opacity=0;$('s1p').textContent='';const va=()=>mueve?setTimeout(va,300):pg[ya].firstElementChild.id==='sello'&&pasa(lugar('carta'));setTimeout(()=>$('sobre').classList.add('vuela'),quieto?0:2500);setTimeout(va,quieto?400:3250)});
+
+/* 2. La carta se escribe con la canción y termina en su silencio, cerca del segundo 44 */
+const pal=[];document.querySelectorAll('.hoja p:not(.firma)').forEach(p=>{const w=p.textContent.split(' ');p.textContent='';w.forEach((t,i)=>{const e=document.createElement('span');e.className='w';e.textContent=t;p.append(e,' ');pal.push({e,k:t.length+2+(/[.:]$/.test(t)?7:/,$/.test(t)?3:0)+(i===w.length-1?9:0)})})});
+entrar.carta=()=>{const f=document.querySelector('.firma'),tot=pal.reduce((a,p)=>a+p.k,0),t=au.currentTime,dur=quieto?.1:!au.paused&&t<20?REPOSO-t:30;let c=0,n=0;
+ const escribe=dt=>{const d=pg[lugar('carta')];if(pg[ya]!==d)return;c+=dt*tot/dur;let a=0,u;for(let i=0;i<n;i++)a+=pal[i].k;while(n<pal.length&&a<=c){pal[n].e.classList.add('on');a+=pal[n].k;n++}
+  u=n<pal.length?pal[Math.max(0,n-1)].e:f;const y=u.getBoundingClientRect().bottom,m=d.clientHeight*.66;if(y>m&&performance.now()-tocado>4000)d.scrollTop+=Math.max(1,(y-m)*.05);
+  if(n===pal.length&&c>tot){f.classList.add('on');if(c>tot*(1+3.4/dur)){tareas.delete(escribe);abreFlecha('carta')}}};tareas.add(escribe)};
+
+/* 3. Cada esfera se enciende al tocarla */
+it.forEach((li,i)=>li.querySelector('.bola').onclick=()=>{if(carr()&&i!==pos){ir(i);return}if(li.classList.contains('luce'))return;li.classList.add('luce');vibra(25);const[X,Y]=centro(li.querySelector('.bola'));chispas(X,Y+20,46);
+ const q=it.filter(e=>!e.classList.contains('luce')).length;$('desliza').textContent=q?(carr()?'Deslice hacia la siguiente esfera':q===1?'Falta una':`Faltan ${q}`):'Todas encendidas, como nuestra historia';if(!q)setTimeout(()=>{fiesta(24);abreFlecha('recuerdos')},2600)});
+const carr=()=>fila.scrollWidth>fila.clientWidth+8;
+fila.addEventListener('scroll',()=>{if(!listo.recuerdos&&carr())$('desliza').textContent=it[pos].classList.contains('luce')?(it.every(e=>e.classList.contains('luce'))?'Todas encendidas, como nuestra historia':'Deslice hacia la siguiente esfera'):'Toque la esfera para encenderla'},{passive:true});
+
+/* 4. El corazón late con la canción y entrega una promesa por toque */
+{const pr=[...document.querySelectorAll('#promesas li')];let n=0;$('corazon').onclick=()=>{const b=$('corazon');if(b.disabled||!pr[n])return;chispas(...centro(b),30);vibra([20,90,20]);pr[n].classList.add('on');baja(pr[n],'center');n++;b.disabled=true;
+ $('pp').textContent=n<4?['','Una promesa','Dos promesas','Tres promesas'][n]:'Y todas son para usted';setTimeout(()=>{if(n<4){b.disabled=false;$('pp').textContent='Toque otra vez'}else{$('pulso').hidden=true;abreFlecha('promesas')}},n<4?2600:3400)}}
+
+/* 5. Los anillos se unen mientras ella mantiene el sí */
+const junta=v=>{const k=46*(1-v);$('an1').setAttribute('transform',`translate(${-k} 0)`);$('an2').setAttribute('transform',`translate(${k} 0)`);$('lleno').style.transform=`scaleX(${v})`};junta(0);
+mantener($('acepto'),3,(v,on)=>{junta(v);if(on&&Math.random()<v*.4)chispas(...centro($('anillos')),2)},()=>{$('cruce').setAttribute('opacity',1);$('ayuda').classList.add('hecho');vibra([50,60,50,60,160]);chispas(...centro($('anillos')),120);fiesta(110);
+ let q=40;const ll=()=>{if(listo.cierre)q=1;else fiesta(3);if(!--q)alPulso.delete(ll)};alPulso.add(ll);
+ $('resp').textContent=Date.now()<BODA?'La espero el martes, futura esposa mía':'Para siempre, esposa mía';baja($('resp'));setTimeout(()=>abreFlecha('final'),3800)});
+
+/* 6. Cierre */
+entrar.cierre=()=>{listo.cierre=true;oro=oro.filter(p=>p.y>H*.8);nace=performance.now();$('cierre').classList.add('on')};
+if(Date.now()>=BODA)$('fp').textContent='Gracias por ser mi esposa.';
+$('otra').onclick=()=>location.reload();
+}
+</script>
+</body>
+</html>
